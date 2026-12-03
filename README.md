@@ -1,4 +1,4 @@
-# UwU_Driver Made By @Br0kenFox (Telegram) 
+# UwU_Driver
 
 Strictly for educational purposes
 
@@ -125,10 +125,6 @@ sc delete UwU_Driver
 ```
 
 `DriverUnload` восстанавливает оригинальный пролог `NtQuerySystemInformation` перед освобождением трамплина.
-
-
-My Telegram Use: @Br0kenFox
-My Telegram Channel: t.me/MadnessCode
 
 Thanks everyone for your support ^w^
 And Special thanks for @AsoiX_S for the bug fix
